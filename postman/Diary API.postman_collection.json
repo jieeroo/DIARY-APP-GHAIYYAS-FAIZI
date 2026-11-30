@@ -1,0 +1,15 @@
+{
+  "info": {
+    "name": "Diary API",
+    "description": "CRUD and favorite API requests. Start backend and import this collection in Postman.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:3000" }, { "key": "diaryId", "value": "1" }],
+  "item": [
+    { "name": "GET - Search diaries", "request": { "method": "GET", "url": "{{baseUrl}}/api/diaries?search=hari" } },
+    { "name": "POST - Create diary", "event": [{ "listen": "test", "script": { "exec": ["if (pm.response.code === 201) pm.collectionVariables.set('diaryId', pm.response.json().id);"] } }], "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"title\": \"Catatan hari ini\",\n  \"body\": \"Hari yang menyenangkan\",\n  \"mood\": \"happy\",\n  \"liked\": false\n}" }, "url": "{{baseUrl}}/api/diaries" } },
+    { "name": "PUT - Favorite diary", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"liked\": true\n}" }, "url": "{{baseUrl}}/api/diaries/{{diaryId}}" } },
+    { "name": "DELETE - Remove diary", "request": { "method": "DELETE", "url": "{{baseUrl}}/api/diaries/{{diaryId}}" } },
+    { "name": "POST - Invalid short title (400)", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"title\": \"ab\",\n  \"body\": \"Judul ini tidak valid\"\n}" }, "url": "{{baseUrl}}/api/diaries" } }
+  ]
+}

@@ -1,0 +1,1315 @@
+{
+  "run": {
+    "meta": {
+      "collectionId": "b1505ae7-648c-427d-91c6-f40f95bda4a9",
+      "collectionName": "Diary API",
+      "started": 1796045259741,
+      "completed": 1796045260205,
+      "duration": 464
+    },
+    "summary": {
+      "iterations": {
+        "executed": 1,
+        "errors": 0
+      },
+      "executedRequests": {
+        "executed": 5,
+        "errors": 0
+      },
+      "prerequestScripts": {
+        "executed": 0,
+        "errors": 0
+      },
+      "postresponseScripts": {
+        "executed": 1,
+        "errors": 0
+      },
+      "tests": {
+        "executed": 0,
+        "failed": 0,
+        "passed": 0,
+        "skipped": 0
+      },
+      "timeStats": {
+        "responseAverage": 9.6,
+        "responseMin": 4,
+        "responseMax": 23,
+        "responseStandardDeviation": 6.829348431585548
+      }
+    },
+    "executions": [
+      {
+        "iterationCount": 0,
+        "requestExecuted": {
+          "id": "63b9e226-41d3-45b2-a194-f7a24f8a3096",
+          "name": "GET - Search diaries",
+          "url": {
+            "protocol": "http",
+            "port": "3000",
+            "path": [
+              "api",
+              "diaries"
+            ],
+            "host": [
+              "localhost"
+            ],
+            "query": [
+              {
+                "key": "search",
+                "value": "hari"
+              }
+            ],
+            "variable": []
+          },
+          "headers": [
+            {
+              "key": "User-Agent",
+              "value": "PostmanRuntime/7.43.4",
+              "system": true
+            },
+            {
+              "key": "Accept",
+              "value": "*/*",
+              "system": true
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache",
+              "system": true
+            },
+            {
+              "key": "Postman-Token",
+              "value": "62a0a6f7-d76f-489b-a952-401b943b6306",
+              "system": true
+            },
+            {
+              "key": "Host",
+              "value": "localhost:3000",
+              "system": true
+            },
+            {
+              "key": "Accept-Encoding",
+              "value": "gzip, deflate, br",
+              "system": true
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive",
+              "system": true
+            }
+          ],
+          "method": "GET"
+        },
+        "response": {
+          "id": "316efd20-84aa-416a-b697-6d9b8f2a513c",
+          "_details": {
+            "name": "OK",
+            "detail": "Standard response for successful HTTP requests. The actual response will depend on the request method used. In a GET request, the response will contain an entity corresponding to the requested resource. In a POST request the response will contain an entity describing or containing the result of the action.",
+            "code": 200,
+            "standardName": "OK"
+          },
+          "status": "OK",
+          "code": 200,
+          "headers": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,POST,PUT,DELETE,OPTIONS"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "305"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"131-p0eJiDeG9t2f5ktZYF9V+nY2T4k\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 30 Nov 2026 13:27:39 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "stream": {
+            "type": "Buffer",
+            "data": [
+              91,
+              123,
+              34,
+              105,
+              100,
+              34,
+              58,
+              52,
+              44,
+              34,
+              116,
+              105,
+              116,
+              108,
+              101,
+              34,
+              58,
+              34,
+              83,
+              101,
+              109,
+              97,
+              110,
+              103,
+              97,
+              116,
+              32,
+              66,
+              97,
+              114,
+              117,
+              34,
+              44,
+              34,
+              98,
+              111,
+              100,
+              121,
+              34,
+              58,
+              34,
+              72,
+              97,
+              114,
+              105,
+              32,
+              105,
+              110,
+              105,
+              32,
+              97,
+              107,
+              117,
+              32,
+              98,
+              101,
+              114,
+              97,
+              110,
+              105,
+              32,
+              109,
+              101,
+              109,
+              117,
+              108,
+              97,
+              105,
+              32,
+              104,
+              97,
+              108,
+              32,
+              98,
+              97,
+              114,
+              117,
+              46,
+              34,
+              44,
+              34,
+              109,
+              111,
+              111,
+              100,
+              34,
+              58,
+              34,
+              101,
+              120,
+              99,
+              105,
+              116,
+              101,
+              100,
+              34,
+              44,
+              34,
+              108,
+              105,
+              107,
+              101,
+              100,
+              34,
+              58,
+              102,
+              97,
+              108,
+              115,
+              101,
+              44,
+              34,
+              99,
+              114,
+              101,
+              97,
+              116,
+              101,
+              100,
+              95,
+              97,
+              116,
+              34,
+              58,
+              34,
+              50,
+              48,
+              50,
+              54,
+              45,
+              49,
+              49,
+              45,
+              51,
+              48,
+              84,
+              49,
+              51,
+              58,
+              50,
+              48,
+              58,
+              49,
+              48,
+              46,
+              48,
+              48,
+              48,
+              90,
+              34,
+              125,
+              44,
+              123,
+              34,
+              105,
+              100,
+              34,
+              58,
+              53,
+              44,
+              34,
+              116,
+              105,
+              116,
+              108,
+              101,
+              34,
+              58,
+              34,
+              72,
+              97,
+              114,
+              105,
+              32,
+              121,
+              97,
+              110,
+              103,
+              32,
+              76,
+              101,
+              108,
+              97,
+              104,
+              34,
+              44,
+              34,
+              98,
+              111,
+              100,
+              121,
+              34,
+              58,
+              34,
+              65,
+              107,
+              117,
+              32,
+              109,
+              101,
+              114,
+              97,
+              115,
+              97,
+              32,
+              99,
+              97,
+              112,
+              101,
+              107,
+              32,
+              100,
+              97,
+              110,
+              32,
+              98,
+              117,
+              116,
+              117,
+              104,
+              32,
+              119,
+              97,
+              107,
+              116,
+              117,
+              32,
+              115,
+              101,
+              110,
+              100,
+              105,
+              114,
+              105,
+              46,
+              34,
+              44,
+              34,
+              109,
+              111,
+              111,
+              100,
+              34,
+              58,
+              34,
+              115,
+              97,
+              100,
+              34,
+              44,
+              34,
+              108,
+              105,
+              107,
+              101,
+              100,
+              34,
+              58,
+              102,
+              97,
+              108,
+              115,
+              101,
+              44,
+              34,
+              99,
+              114,
+              101,
+              97,
+              116,
+              101,
+              100,
+              95,
+              97,
+              116,
+              34,
+              58,
+              34,
+              50,
+              48,
+              50,
+              54,
+              45,
+              49,
+              49,
+              45,
+              51,
+              48,
+              84,
+              49,
+              51,
+              58,
+              50,
+              48,
+              58,
+              49,
+              48,
+              46,
+              48,
+              48,
+              48,
+              90,
+              34,
+              125,
+              93
+            ]
+          },
+          "cookies": [],
+          "responseTime": 23,
+          "responseSize": 305,
+          "downloadedBytes": 305
+        },
+        "tests": [],
+        "errors": []
+      },
+      {
+        "iterationCount": 0,
+        "requestExecuted": {
+          "id": "9bc114f4-8a2c-491c-86bc-4bdddd1780be",
+          "name": "POST - Create diary",
+          "url": {
+            "protocol": "http",
+            "port": "3000",
+            "path": [
+              "api",
+              "diaries"
+            ],
+            "host": [
+              "localhost"
+            ],
+            "query": [],
+            "variable": []
+          },
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "User-Agent",
+              "value": "PostmanRuntime/7.43.4",
+              "system": true
+            },
+            {
+              "key": "Accept",
+              "value": "*/*",
+              "system": true
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache",
+              "system": true
+            },
+            {
+              "key": "Postman-Token",
+              "value": "7208b1ee-6436-4491-8707-f48118491296",
+              "system": true
+            },
+            {
+              "key": "Host",
+              "value": "localhost:3000",
+              "system": true
+            },
+            {
+              "key": "Accept-Encoding",
+              "value": "gzip, deflate, br",
+              "system": true
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive",
+              "system": true
+            },
+            {
+              "key": "Content-Length",
+              "value": "106",
+              "system": true
+            }
+          ],
+          "method": "POST",
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"title\": \"Catatan hari ini\",\n  \"body\": \"Hari yang menyenangkan\",\n  \"mood\": \"happy\",\n  \"liked\": false\n}"
+          }
+        },
+        "response": {
+          "id": "a60f1323-b8ff-4dca-bc78-a3b01e4e74bc",
+          "_details": {
+            "name": "Created",
+            "detail": "The request has been fulfilled and resulted in a new resource being created.",
+            "code": 201,
+            "standardName": "Created"
+          },
+          "status": "Created",
+          "code": 201,
+          "headers": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,POST,PUT,DELETE,OPTIONS"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "136"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"88-h3YvgnWoTUAFsqP9/e4y+DGjRng\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 30 Nov 2026 13:27:39 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "stream": {
+            "type": "Buffer",
+            "data": [
+              123,
+              34,
+              105,
+              100,
+              34,
+              58,
+              55,
+              44,
+              34,
+              116,
+              105,
+              116,
+              108,
+              101,
+              34,
+              58,
+              34,
+              67,
+              97,
+              116,
+              97,
+              116,
+              97,
+              110,
+              32,
+              104,
+              97,
+              114,
+              105,
+              32,
+              105,
+              110,
+              105,
+              34,
+              44,
+              34,
+              98,
+              111,
+              100,
+              121,
+              34,
+              58,
+              34,
+              72,
+              97,
+              114,
+              105,
+              32,
+              121,
+              97,
+              110,
+              103,
+              32,
+              109,
+              101,
+              110,
+              121,
+              101,
+              110,
+              97,
+              110,
+              103,
+              107,
+              97,
+              110,
+              34,
+              44,
+              34,
+              109,
+              111,
+              111,
+              100,
+              34,
+              58,
+              34,
+              104,
+              97,
+              112,
+              112,
+              121,
+              34,
+              44,
+              34,
+              108,
+              105,
+              107,
+              101,
+              100,
+              34,
+              58,
+              102,
+              97,
+              108,
+              115,
+              101,
+              44,
+              34,
+              99,
+              114,
+              101,
+              97,
+              116,
+              101,
+              100,
+              95,
+              97,
+              116,
+              34,
+              58,
+              34,
+              50,
+              48,
+              50,
+              54,
+              45,
+              49,
+              49,
+              45,
+              51,
+              48,
+              84,
+              49,
+              51,
+              58,
+              50,
+              55,
+              58,
+              51,
+              57,
+              46,
+              48,
+              48,
+              48,
+              90,
+              34,
+              125
+            ]
+          },
+          "cookies": [],
+          "responseTime": 8,
+          "responseSize": 136,
+          "downloadedBytes": 136
+        },
+        "tests": [],
+        "errors": []
+      },
+      {
+        "iterationCount": 0,
+        "requestExecuted": {
+          "id": "c9a5716f-ff1b-448a-b062-82ae2143ba8a",
+          "name": "PUT - Favorite diary",
+          "url": {
+            "protocol": "http",
+            "port": "3000",
+            "path": [
+              "api",
+              "diaries",
+              "7"
+            ],
+            "host": [
+              "localhost"
+            ],
+            "query": [],
+            "variable": []
+          },
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "User-Agent",
+              "value": "PostmanRuntime/7.43.4",
+              "system": true
+            },
+            {
+              "key": "Accept",
+              "value": "*/*",
+              "system": true
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache",
+              "system": true
+            },
+            {
+              "key": "Postman-Token",
+              "value": "57ddda0b-23bb-4770-a3ca-3ed534750615",
+              "system": true
+            },
+            {
+              "key": "Host",
+              "value": "localhost:3000",
+              "system": true
+            },
+            {
+              "key": "Accept-Encoding",
+              "value": "gzip, deflate, br",
+              "system": true
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive",
+              "system": true
+            },
+            {
+              "key": "Content-Length",
+              "value": "19",
+              "system": true
+            }
+          ],
+          "method": "PUT",
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"liked\": true\n}"
+          }
+        },
+        "response": {
+          "id": "3cb205d5-b8fd-4e68-beaa-752c70ab6050",
+          "_details": {
+            "name": "OK",
+            "detail": "Standard response for successful HTTP requests. The actual response will depend on the request method used. In a GET request, the response will contain an entity corresponding to the requested resource. In a POST request the response will contain an entity describing or containing the result of the action.",
+            "code": 200,
+            "standardName": "OK"
+          },
+          "status": "OK",
+          "code": 200,
+          "headers": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,POST,PUT,DELETE,OPTIONS"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "135"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"87-85FW4sAVybxs58s/emayhgquiUM\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 30 Nov 2026 13:27:40 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "stream": {
+            "type": "Buffer",
+            "data": [
+              123,
+              34,
+              105,
+              100,
+              34,
+              58,
+              55,
+              44,
+              34,
+              116,
+              105,
+              116,
+              108,
+              101,
+              34,
+              58,
+              34,
+              67,
+              97,
+              116,
+              97,
+              116,
+              97,
+              110,
+              32,
+              104,
+              97,
+              114,
+              105,
+              32,
+              105,
+              110,
+              105,
+              34,
+              44,
+              34,
+              98,
+              111,
+              100,
+              121,
+              34,
+              58,
+              34,
+              72,
+              97,
+              114,
+              105,
+              32,
+              121,
+              97,
+              110,
+              103,
+              32,
+              109,
+              101,
+              110,
+              121,
+              101,
+              110,
+              97,
+              110,
+              103,
+              107,
+              97,
+              110,
+              34,
+              44,
+              34,
+              109,
+              111,
+              111,
+              100,
+              34,
+              58,
+              34,
+              104,
+              97,
+              112,
+              112,
+              121,
+              34,
+              44,
+              34,
+              108,
+              105,
+              107,
+              101,
+              100,
+              34,
+              58,
+              116,
+              114,
+              117,
+              101,
+              44,
+              34,
+              99,
+              114,
+              101,
+              97,
+              116,
+              101,
+              100,
+              95,
+              97,
+              116,
+              34,
+              58,
+              34,
+              50,
+              48,
+              50,
+              54,
+              45,
+              49,
+              49,
+              45,
+              51,
+              48,
+              84,
+              49,
+              51,
+              58,
+              50,
+              55,
+              58,
+              51,
+              57,
+              46,
+              48,
+              48,
+              48,
+              90,
+              34,
+              125
+            ]
+          },
+          "cookies": [],
+          "responseTime": 7,
+          "responseSize": 135,
+          "downloadedBytes": 135
+        },
+        "tests": [],
+        "errors": []
+      },
+      {
+        "iterationCount": 0,
+        "requestExecuted": {
+          "id": "c68ac9e0-5ac6-4bf3-8afc-42589b0bd05c",
+          "name": "DELETE - Remove diary",
+          "url": {
+            "protocol": "http",
+            "port": "3000",
+            "path": [
+              "api",
+              "diaries",
+              "7"
+            ],
+            "host": [
+              "localhost"
+            ],
+            "query": [],
+            "variable": []
+          },
+          "headers": [
+            {
+              "key": "User-Agent",
+              "value": "PostmanRuntime/7.43.4",
+              "system": true
+            },
+            {
+              "key": "Accept",
+              "value": "*/*",
+              "system": true
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache",
+              "system": true
+            },
+            {
+              "key": "Postman-Token",
+              "value": "bbaa4649-5881-4de6-ae7c-9c4f5a68355b",
+              "system": true
+            },
+            {
+              "key": "Host",
+              "value": "localhost:3000",
+              "system": true
+            },
+            {
+              "key": "Accept-Encoding",
+              "value": "gzip, deflate, br",
+              "system": true
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive",
+              "system": true
+            }
+          ],
+          "method": "DELETE"
+        },
+        "response": {
+          "id": "3f1e03b1-dcdb-4bcd-92ce-03286df5fd6d",
+          "_details": {
+            "name": "No Content",
+            "detail": "The server successfully processed the request, but is not returning any content.",
+            "code": 204,
+            "standardName": "No Content"
+          },
+          "status": "No Content",
+          "code": 204,
+          "headers": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,POST,PUT,DELETE,OPTIONS"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 30 Nov 2026 13:27:40 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "stream": {
+            "type": "Buffer",
+            "data": []
+          },
+          "cookies": [],
+          "responseTime": 6,
+          "responseSize": 0,
+          "downloadedBytes": 0
+        },
+        "tests": [],
+        "errors": []
+      },
+      {
+        "iterationCount": 0,
+        "requestExecuted": {
+          "id": "0c1242b1-99d0-4bb3-916f-cadc6445152e",
+          "name": "POST - Invalid short title (400)",
+          "url": {
+            "protocol": "http",
+            "port": "3000",
+            "path": [
+              "api",
+              "diaries"
+            ],
+            "host": [
+              "localhost"
+            ],
+            "query": [],
+            "variable": []
+          },
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "User-Agent",
+              "value": "PostmanRuntime/7.43.4",
+              "system": true
+            },
+            {
+              "key": "Accept",
+              "value": "*/*",
+              "system": true
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache",
+              "system": true
+            },
+            {
+              "key": "Postman-Token",
+              "value": "2f3ae1d1-6263-4bcf-8c97-81c9e6686b3c",
+              "system": true
+            },
+            {
+              "key": "Host",
+              "value": "localhost:3000",
+              "system": true
+            },
+            {
+              "key": "Accept-Encoding",
+              "value": "gzip, deflate, br",
+              "system": true
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive",
+              "system": true
+            },
+            {
+              "key": "Content-Length",
+              "value": "54",
+              "system": true
+            }
+          ],
+          "method": "POST",
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"title\": \"ab\",\n  \"body\": \"Judul ini tidak valid\"\n}"
+          }
+        },
+        "response": {
+          "id": "dd8dcfb7-32d7-4356-840b-bc3dcf759c72",
+          "_details": {
+            "name": "Bad Request",
+            "detail": "The request cannot be fulfilled due to bad syntax.",
+            "code": 400,
+            "standardName": "Bad Request"
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "headers": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "GET,POST,PUT,DELETE,OPTIONS"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "52"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"34-MFdaughMrerMH+vushipQIckttA\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 30 Nov 2026 13:27:40 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "stream": {
+            "type": "Buffer",
+            "data": [
+              123,
+              34,
+              101,
+              114,
+              114,
+              111,
+              114,
+              34,
+              58,
+              34,
+              116,
+              105,
+              116,
+              108,
+              101,
+              32,
+              109,
+              117,
+              115,
+              116,
+              32,
+              99,
+              111,
+              110,
+              116,
+              97,
+              105,
+              110,
+              32,
+              97,
+              116,
+              32,
+              108,
+              101,
+              97,
+              115,
+              116,
+              32,
+              51,
+              32,
+              99,
+              104,
+              97,
+              114,
+              97,
+              99,
+              116,
+              101,
+              114,
+              115,
+              34,
+              125
+            ]
+          },
+          "cookies": [],
+          "responseTime": 4,
+          "responseSize": 52,
+          "downloadedBytes": 52
+        },
+        "tests": [],
+        "errors": []
+      }
+    ],
+    "runError": null
+  }
+}
